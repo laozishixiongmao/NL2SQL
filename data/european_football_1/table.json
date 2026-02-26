@@ -1,0 +1,134 @@
+{
+    "db_id": "european_football_1",
+    "table_names_original": [
+      "divisions",
+      "matchs"
+    ],
+    "table_names": [
+      "divisions",
+      "matchs"
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "division"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "Div"
+      ],
+      [
+        1,
+        "Date"
+      ],
+      [
+        1,
+        "HomeTeam"
+      ],
+      [
+        1,
+        "AwayTeam"
+      ],
+      [
+        1,
+        "FTHG"
+      ],
+      [
+        1,
+        "FTAG"
+      ],
+      [
+        1,
+        "FTR"
+      ],
+      [
+        1,
+        "season"
+      ]
+    ],
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "division"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "Division"
+      ],
+      [
+        1,
+        "Date"
+      ],
+      [
+        1,
+        "HomeTeam"
+      ],
+      [
+        1,
+        "AwayTeam"
+      ],
+      [
+        1,
+        "Final-time Home-team Goals"
+      ],
+      [
+        1,
+        "Final-time Away-team Goals"
+      ],
+      [
+        1,
+        "Final-time Results"
+      ],
+      [
+        1,
+        "season"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "date",
+      "text",
+      "text",
+      "integer",
+      "integer",
+      "text",
+      "integer"
+    ],
+    "primary_keys": [
+      1
+    ],
+    "foreign_keys": [
+      [
+        4,
+        1
+      ]
+    ]
+}

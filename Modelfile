@@ -1,0 +1,17 @@
+FROM qwen2.5-coder:3b
+
+# 设置系统提示词
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ if .Prompt }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+{{ end }}<|im_start|>assistant
+{{ .Response }}<|im_end|>"""
+
+# 设置参数
+PARAMETER temperature 0.1
+PARAMETER top_p 0.8
+PARAMETER max_tokens 200
+
+# 系统提示
+SYSTEM "你是一个专业的SQL生成助手。根据用户的问题和数据库schema生成准确的SQL查询。要求：1. 只生成SQL语句，不要解释；2. 使用正确的表名和字段名；3. 包含适当的WHERE条件；4. 考虑性能优化"
